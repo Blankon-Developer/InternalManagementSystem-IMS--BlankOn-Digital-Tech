@@ -1,0 +1,10 @@
+name = "blankon-gateway-router"
+main = "gateway-worker.js"
+compatibility_date = "2024-08-24"
+compatibility_flags = ["nodejs_compat"]
+
+# Pasang Worker ini pada domain utama Anda di Cloudflare:
+# routes = [
+#   { pattern = "www.blankon.tech/*", zone_name = "blankon.tech" },
+#   { pattern = "blankon.tech/*", zone_name = "blankon.tech" }
+# ]

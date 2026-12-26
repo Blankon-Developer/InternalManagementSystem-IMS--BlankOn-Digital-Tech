@@ -1,0 +1,3 @@
+# Cloudflare Pages SPA Fallback configuration for BlankOn IMS
+# All dynamic client-side routes under /internal fallback to /internal/index.html
+/internal/*  /internal/index.html  200

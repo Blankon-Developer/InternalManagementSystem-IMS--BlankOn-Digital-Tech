@@ -1,0 +1,25 @@
+name = "blankon-ims"
+compatibility_date = "2024-08-24"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "out"
+
+# ========================================================
+# Cloudflare D1 Database Binding untuk SuperTokens & RBAC
+# ========================================================
+# Jalankan perintah ini di CLI untuk membuat database D1 di Cloudflare:
+#   npx wrangler d1 create blankon_ims_d1
+# Lalu masukkan database_id yang dihasilkan ke baris di bawah:
+[[d1_databases]]
+binding = "DB"
+database_name = "blankon_ims_d1"
+database_id = "blankon-ims-d1-production-uuid"
+migrations_dir = "d1"
+
+# Environment Variables untuk SuperTokens Core & OAuth Client
+[vars]
+SUPERTOKENS_CONNECTION_URI = "https://try.supertokens.com" # Atau URL self-hosted SuperTokens Core Anda
+SUPERTOKENS_APP_NAME = "BlankOn IMS"
+SUPERTOKENS_API_DOMAIN = "https://www.blankon.tech"
+SUPERTOKENS_WEBSITE_DOMAIN = "https://www.blankon.tech"
+SUPERTOKENS_WEBSITE_BASE_PATH = "/internal"
+SUPERTOKENS_API_BASE_PATH = "/internal/api/auth"
